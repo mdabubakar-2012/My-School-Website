@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>আইডিয়াল প্রি-ক্যাডেট অ্যান্ড হাই স্কুল | Ideal Pre-Cadet & High School</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandPrimary: '#1e3a8a',   /* Royal Blue */
+                        brandSecondary: '#0284c7', /* Sky Blue */
+                        brandAccent: '#d97706',    /* Golden Amber */
+                        bgLight: '#f8fafc'
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'Hind Siliguri', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts & FontAwesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body { font-family: 'Poppins', 'Hind Siliguri', sans-serif; }
+        .hero-gradient { background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%); }
+        .custom-glow:hover { box-shadow: 0 10px 25px -5px rgba(30, 58, 138, 0.2); }
+    </style>
+</head>
+<body class="bg-bgLight text-slate-800 min-h-screen">
+
+    <!-- ১. টপ হেডার বার -->
+    <div class="bg-brandPrimary text-white text-xs sm:text-sm py-2 px-4 sm:px-8 flex justify-between items-center border-b border-blue-900">
+        <div class="flex items-center gap-4">
+            <span><i class="fa-solid fa-phone text-amber-400 mr-1"></i> ০১৭৯১৬৩৭০১৫</span>
+            <span class="hidden md:inline"><i class="fa-solid fa-location-dot text-amber-400 mr-1"></i> কাশিপুর বাজার, বাউফল</span>
+        </div>
+        <div>
+            <span class="text-amber-400 font-semibold">EIIN: XXXXXX</span>
+        </div>
+    </div>
+
+    <!-- ২. নেভিগেশন বার (Navbar) -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur shadow-md px-4 sm:px-8 py-4 flex justify-between items-center">
+        <a href="#" class="flex items-center gap-3">
+            <div class="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-tr from-brandPrimary to-brandSecondary rounded-xl flex items-center justify-center text-white font-bold text-xl shadow-md">
+                I
+            </div>
+            <div>
+                <span class="text-base sm:text-xl font-bold block text-brandPrimary tracking-tight">আইডিয়াল প্রি-ক্যাডেট অ্যান্ড হাই স্কুল</span>
+                <span class="text-[10px] sm:text-xs text-slate-500 block -mt-1 tracking-wider">IDEAL PRE-CADET & HIGH SCHOOL</span>
+            </div>
+        </a>
+
+        <!-- ডেক্সটপ মেনু -->
+        <div class="hidden lg:flex items-center gap-8 font-medium text-slate-700">
+            <a href="#" class="hover:text-brandSecondary transition-colors">হোম</a>
+            <a href="#about" class="hover:text-brandSecondary transition-colors">পরিচিতি</a>
+            <a href="#notices" class="hover:text-brandSecondary transition-colors">নোটিশ বোর্ড</a>
+            <a href="#academics" class="hover:text-brandSecondary transition-colors">ফলাফল</a>
+            <a href="#contact" class="hover:text-brandSecondary transition-colors">যোগাযোগ</a>
+            <a href="#admission" class="bg-brandPrimary text-white px-5 py-2.5 rounded-full hover:bg-blue-800 transition-all shadow-md">অনলাইন ভর্তি</a>
+        </div>
+
+        <!-- মোবাইল মেনু বাটন -->
+        <button onclick="toggleMobileMenu()" class="lg:hidden text-2xl text-brandPrimary focus:outline-none">
+            <i id="menu-btn-icon" class="fa-solid fa-bars"></i>
+        </button>
+    </nav>
+
+    <!-- মোবাইল ড্রপডাউন মেনু -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-200 absolute w-full left-0 z-40 p-6 shadow-xl space-y-4">
+        <a href="#" onclick="toggleMobileMenu()" class="block font-medium text-slate-700 hover:text-brandSecondary">হোম</a>
+        <a href="#about" onclick="toggleMobileMenu()" class="block font-medium text-slate-700 hover:text-brandSecondary">পরিচিতি</a>
+        <a href="#notices" onclick="toggleMobileMenu()" class="block font-medium text-slate-700 hover:text-brandSecondary">নোটিশ বোর্ড</a>
+        <a href="#academics" onclick="toggleMobileMenu()" class="block font-medium text-slate-700 hover:text-brandSecondary">ফলাফল</a>
+        <a href="#contact" onclick="toggleMobileMenu()" class="block font-medium text-slate-700 hover:text-brandSecondary">যোগাযোগ</a>
+        <a href="#admission" onclick="toggleMobileMenu()" class="block bg-brandPrimary text-white text-center py-2.5 rounded-xl">অনলাইন ভর্তি</a>
+    </div>
+
+    <!-- ৩. হিরো সেকশন (Hero Section) -->
+    <section class="relative hero-gradient text-white py-20 sm:py-28 px-4 sm:px-8 overflow-hidden">
+        <div class="absolute inset-0 opacity-5 bg-[linear-gradient(to_right,#ffffff_1px,transparent_1px),linear-gradient(to_bottom,#ffffff_1px,transparent_1px)] bg-[size:30px_30px]"></div>
+        
+        <div class="max-w-6xl mx-auto flex flex-col lg:flex-row items-center gap-12 relative z-10">
+            <div class="lg:w-1/2 text-center lg:text-left">
+                <span class="bg-amber-500/20 text-amber-400 border border-amber-500/30 px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold inline-block mb-6">শিক্ষা-শান্তি-প্রগতি, এই তিনেই অগ্রগতি।</span>
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold mb-6 leading-tight text-white">
+                    আইডিয়াল প্রি-ক্যাডেট <br>অ্যান্ড হাই স্কুল
+                </h1>
+                
+                <!-- স্কুল কবিতা বক্স -->
+                <div class="bg-white/10 backdrop-blur-sm border-l-4 border-amber-500 p-4 rounded-r-xl max-w-xl mx-auto lg:mx-0 text-left mb-8">
+                    <p class="italic text-slate-200 text-sm sm:text-base leading-relaxed">
+                        "স্কুল মোদের আইডিয়াল,<br>
+                        গড়ি দেশ গড়ার মজবুত দেয়াল।"
+                    </p>
+                </div>
+
+                <p class="text-xs sm:text-sm text-slate-300 mb-8 max-w-md mx-auto lg:mx-0">
+                    <i class="fa-solid fa-map-marker-alt text-amber-400 mr-1"></i> কাশিপুর বাজার, বাউফল, পটুয়াখালী।
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
+                    <a href="#admission" class="bg-amber-500 text-slate-900 font-bold px-8 py-3.5 rounded-xl hover:bg-amber-400 transition-all text-center shadow-lg">ভর্তি আবেদন ২০২৬</a>
+                    <a href="#notices" class="bg-slate-800 border border-slate-700 hover:bg-slate-700 text-white font-semibold px-8 py-3.5 rounded-xl transition-all text-center">নোটিশ বোর্ড</a>
+                </div>
+            </div>
+            
+            <div class="lg:w-1/2 w-full max-w-md lg:max-w-none">
+                <div class="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white/10">
+                    <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=800&q=80" alt="Ideal School Campus" class="w-full h-[320px] object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 to-transparent"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ৪. প্রধান শিক্ষকের বাণী -->
+    <section id="about" class="py-16 px-4 sm:px-8 max-w-5xl mx-auto">
+        <div class="bg-white border border-slate-200 rounded-3xl p-6 sm:p-10 shadow-xl flex flex-col md:flex-row items-center gap-10">
+            <div class="md:w-1/3 text-center">
+                <div class="w-40 h-40 rounded-full overflow-hidden mx-auto border-4 border-brandPrimary/20 shadow-md mb-4 flex items-center justify-center bg-slate-100">
+                    <i class="fa-solid fa-user-tie text-6xl text-slate-400"></i>
+                </div>
+                <h4 class="text-lg font-bold text-brandPrimary">সেলিম স্যার</h4>
+                <p class="text-xs text-slate-500">প্রধান শিক্ষক</p>
+                <span class="bg-brandPrimary/10 text-brandPrimary text-[10px] font-semibold px-3 py-1 rounded-full mt-2 inline-block">আইডিয়াল প্রি-ক্যাডেট অ্যান্ড হাই স্কুল</span>
+            </div>
+            <div class="md:w-2/3">
+                <div class="text-brandPrimary text-3xl mb-2"><i class="fa-solid fa-quote-left"></i></div>
+                <h2 class="text-2xl font-extrabold text-slate-900 mb-3">প্রধান শিক্ষকের শুভেচ্ছা বাণী</h2>
+                <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                    "আমাদের প্রমিজিং বিদ্যাপীঠ 'আইডিয়াল প্রি-ক্যাডেট অ্যান্ড হাই স্কুল'-এর অফিসিয়াল ওয়েবসাইটে আপনাদের স্বাগতম। আমরা শুধু পাঠ্যপুস্তক শিক্ষাতেই সীমাবদ্ধ নই, বরং প্রতিটি শিক্ষার্থীর নৈতিক চরিত্র গঠন এবং দেশ গড়ার মজবুত দেয়াল হিসেবে গড়ে তুলতে বদ্ধপরিকর। প্রযুক্তিনির্ভর এই ডিজিটাল পোর্টালটি আমাদের প্রাতিষ্ঠানিক স্বচ্ছতা ও আধুনিকায়নের একটি অংশ।"
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ৫. ডিজিটাল নোটিশ বোর্ড -->
+    <section id="notices" class="py-16 bg-slate-100 px-4 sm:px-8">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-10">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-brandPrimary">সর্বশেষ নোটিশ বোর্ড</h2>
+                <div class="w-16 h-1 bg-amber-500 mx-auto mt-3 rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- নোটিশ ১ -->
+                <div class="bg-white border border-slate-200 p-6 rounded-2xl custom-glow transition-all">
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="bg-red-100 text-red-600 text-xs font-bold px-3 py-1 rounded-full">পরীক্ষা</span>
+                        <span class="text-xs text-slate-400"><i class="fa-regular fa-calendar-days mr-1"></i>১১ জুলাই, ২০২৬</span>
+                    </div>
+                    <h3 class="font-bold text-slate-900 mb-2">২০২৬ শিক্ষাবর্ষের অর্ধবার্ষিক পরীক্ষার ফলাফল</h3>
+                    <p class="text-xs text-slate-500 mb-4">খুব শীঘ্রই অনলাইন পোর্টালে সকল শ্রেণির অর্ধবার্ষিক পরীক্ষার ফলাফল প্রকাশ করা হবে। নিচের রেজাল্ট সেকশন থেকে চেক করা যাবে।</p>
+                </div>
+                <!-- নোটিশ ২ -->
+                <div class="bg-white border border-slate-200 p-6 rounded-2xl custom-glow transition-all">
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="bg-blue-100 text-blue-600 text-xs font-bold px-3 py-1 rounded-full">ভর্তি</span>
+                        <span class="text-xs text-slate-400"><i class="fa-regular fa-calendar-days mr-1"></i>১০ জুলাই, ২০২৬</span>
+                    </div>
+                    <h3 class="font-bold text-slate-900 mb-2">নতুন শিক্ষাবর্ষে অনলাইন ভর্তি কার্যক্রম</h3>
+                    <p class="text-xs text-slate-500 mb-4">আমাদের স্কুলে অনলাইন ভর্তি ফরম উন্মুক্ত করা হয়েছে। আগ্রহী অভিভাবকগণ ঘরে বসেই আবেদন সম্পন্ন করতে পারবেন।</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ৬. অনলাইন ডিজিটাল মার্কশিট -->
+    <section id="academics" class="py-16 px-4 sm:px-8 max-w-4xl mx-auto">
+        <div class="bg-brandPrimary text-white rounded-3xl p-6 sm:p-10 shadow-xl text-center">
+            <h3 class="text-xl sm:text-2xl font-bold mb-2"><i class="fa-solid fa-magnifying-glass-chart mr-2 text-amber-400"></i> অনলাইন ফলাফল অনুসন্ধান</h3>
+            <p class="text-xs text-slate-300 mb-6">নিচের বক্সে রোল নম্বর (১০১ বা ১০২) দিয়ে পরীক্ষামূলক ফলাফল দেখুন।</p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center max-w-md mx-auto">
+                <input type="number" id="roll-input" placeholder="রোল নম্বর লিখুন" class="px-4 py-3 rounded-xl text-slate-800 focus:outline-none w-full sm:w-64">
+                <button onclick="checkSchoolResult()" class="bg-amber-500 hover:bg-amber-400 text-slate-900 font-bold px-6 py-3 rounded-xl transition-all">ফলাফল দেখুন</button>
+            </div>
+        </div>
+
+        <!-- রেজাল্ট মডাল পপআপ -->
+        <div id="res-modal" class="fixed inset-0 bg-slate-950/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+            <div class="bg-white rounded-2xl max-w-md w-full p-6 relative">
+                <button onclick="closeResModal()" class="absolute top-3 right-3 text-slate-400 hover:text-slate-600 text-xl"><i class="fa-solid fa-circle-xmark"></i></button>
+                <div id="res-data"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ৭. অনলাইন ভর্তি আবেদন ফর্ম -->
+    <section id="admission" class="py-16 bg-white px-4 sm:px-8 max-w-3xl mx-auto border border-slate-200 rounded-3xl shadow-xl mb-16">
+        <h2 class="text-2xl font-bold text-center text-brandPrimary mb-6">অনলাইন ভর্তি আবেদন ফর্ম</h2>
+        <form onsubmit="alert('আবেদন সফলভাবে সাবমিট হয়েছে! খুব দ্রুত যোগাযোগ করা হবে।'); this.reset(); return false;" class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <input type="text" required placeholder="实时 শিক্ষার্থীর নাম" class="bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 focus:outline-none focus:border-brandSecondary text-sm">
+                <input type="tel" required placeholder="অভিভাবকের মোবাইল নম্বর" class="bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 focus:outline-none focus:border-brandSecondary text-sm">
+            </div>
+            <select class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 focus:outline-none text-sm">
+                <option>প্লে / নার্সারি</option>
+                <option>প্রথম শ্রেণি</option>
+                <option>অষ্টম শ্রেণি</option>
+            </select>
+            <button type="submit" class="bg-brandPrimary text-white font-bold py-3 rounded-xl w-full hover:bg-blue-800 transition-all text-sm">আবেদন জমা দিন</button>
+        </form>
+    </section>
+
+    <!-- ৮. ফুটার ও কন্ট্যাক্ট সেকশন -->
+    <footer id="contact" class="bg-slate-900 text-slate-400 pt-12 pb-6 border-t border-slate-800 px-4 sm:px-8">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 mb-10 text-sm">
+            <div>
+                <h3 class="text-lg font-bold text-white mb-3">আইডিয়াল প্রি-ক্যাডেট অ্যান্ড হাই স্কুল</h3>
+                <p class="leading-relaxed">শিক্ষা, শান্তি ও প্রগতির অনন্য বিদ্যাপীঠ। আমরা শিক্ষার্থীদের সুন্দর ভবিষ্যৎ নিশ্চিত করতে কাজ করে যাচ্ছি।</p>
+            </div>
+            <div>
+                <h3 class="text-lg font-bold text-white mb-3">যোগাযোগের নম্বরসমূহ</h3>
+                <ul class="space-y-2">
+                    <li><i class="fa-solid fa-phone text-amber-500 mr-2"></i>০১৭৯১৬৩৭০১৫</li>
+                    <li><i class="fa-solid fa-phone text-amber-500 mr-2"></i>০১৭৫校৬৪৯০৬৪৪</li>
+                    <li><i class="fa-solid fa-phone text-amber-500 mr-2"></i>০১৭৬২৫৫১৮৯৬</li>
+                    <li><i class="fa-solid fa-phone text-amber-500 mr-2"></i>০১৭১৪৯৩৭৬৬১</li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-lg font-bold text-white mb-3">ঠিকানা</h3>
+                <p><i class="fa-solid fa-map-location-dot text-amber-500 mr-2"></i> কাশিপুর বাজার, আদাবাড়িয়া, বাউফল, পটুয়াখালী।</p>
+            </div>
+        </div>
+
+        <!-- ডেভলপার ক্রেডিট -->
+        <div class="max-w-6xl mx-auto border-t border-slate-800 pt-6 flex flex-col sm:flex-row justify-between items-center text-xs gap-4">
+            <p>&copy; ২০২৬ আইডিয়াল প্রি-ক্যাডেট অ্যান্ড হাই স্কুল।</p>
+            <div class="bg-slate-950 px-4 py-2 rounded-lg border border-slate-800">
+                <p>Designed & Developed by <strong class="text-brandSecondary">Md. Abubakar</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- জাভাস্ক্রিপ্ট -->
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('menu-btn-icon');
+            if(menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+                icon.className = 'fa-solid fa-xmark';
+            } else {
+                menu.classList.add('hidden');
+                icon.className = 'fa-solid fa-bars';
+            }
+        }
+
+        const db = {
+            "101": { name: "রাকিব হাসান", gpa: "৫.০০ (A+)" },
+            "102": { name: "সাদিয়া আফরিন", gpa: "৪.৮৫ (A)" }
+        };
+
+        function checkSchoolResult() {
+            const roll = document.getElementById('roll-input').value.trim();
+            const modal = document.getElementById('res-modal');
+            const content = document.getElementById('res-data');
+            if(!roll) { alert("রোল নম্বর দাও!"); return; }
+            
+            modal.classList.remove('hidden');
+            if(db[roll]) {
+                content.innerHTML = `
+                    <h4 class="font-bold text-lg text-brandPrimary mb-2">ফলাফল কার্ড</h4>
+                    <p class="text-sm">নাম: ${db[roll].name}</p>
+                    <p class="text-sm font-bold text-green-600 mt-1">জিপিএ: ${db[roll].gpa}</p>
+                `;
+            } else {
+                content.innerHTML = `
+                    <p class="text-red-500 font-bold text-center">ফলাফল পাওয়া যায়নি!<br><span class="text-xs text-slate-400">(পরীক্ষামূলক দেখতে ১০১ বা ১০২ টাইপ করো)</span></p>
+                `;
+            }
+        }
+
+        function closeResModal() { 
+            document.getElementById('res-modal').classList.add('hidden'); 
+        }
+    </script>
+</body>
+</html>
